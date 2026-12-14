@@ -268,4 +268,4 @@ It is not an official barangay information system.
 
 **ABOT — Barangay Care**
 
-*Every bit of help, accounted for.*
+*Every bit of help, accounted for. PADAYON IT :)*
