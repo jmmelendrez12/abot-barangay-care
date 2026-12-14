@@ -10,7 +10,7 @@ This project is developed for academic purposes as a front-end prototype.
 
 **Project Title:** ABOT — Barangay Ayuda Tracker
 
-**Course and Section:** [Insert Course and Section]
+**Course and Section:** BSIT 3A
 
 **Group Members:**
 - DELA CRUZ, AIMIEL JADE I.
